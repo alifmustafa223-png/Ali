@@ -124,3 +124,8 @@ dailymind/sleep/stills/
 dailymind/sleep/_audio/
 dailymind/sleep/qc/final.wav
 dailymind/sleep/*.log
+dailymind/mosquito/frames/
+dailymind/mosquito/stills/
+dailymind/mosquito/_audio/
+dailymind/mosquito/qc/final.wav
+dailymind/mosquito/*.log

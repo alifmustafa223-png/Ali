@@ -1,0 +1,62 @@
+[
+ {
+  "check": "frame count",
+  "ok": true,
+  "detail": "1845 / 1845"
+ },
+ {
+  "check": "length 61-65 s",
+  "ok": true,
+  "detail": "61.50 s"
+ },
+ {
+  "check": "no 1-frame pops",
+  "ok": true,
+  "detail": "0 suspects []"
+ },
+ {
+  "check": "shark re-enters at the water surface",
+  "ok": true,
+  "detail": "launch 1.83 s, splash 3.00 s"
+ },
+ {
+  "check": "larvae rest at the surface, never above",
+  "ok": true,
+  "detail": "7 larvae"
+ },
+ {
+  "check": "a new shot at least every 4.5 s",
+  "ok": true,
+  "detail": "24 shots, longest 4.09 s"
+ },
+ {
+  "check": "every spoken word has a caption",
+  "ok": true,
+  "detail": "147 words, missing []"
+ },
+ {
+  "check": "loudness -14 +-0.5 LUFS",
+  "ok": true,
+  "detail": "-14.3 LUFS"
+ },
+ {
+  "check": "true peak <= -1.5 dBTP",
+  "ok": true,
+  "detail": "-2.8 dBTP"
+ },
+ {
+  "check": "no clipped samples",
+  "ok": true,
+  "detail": "0 samples"
+ },
+ {
+  "check": "every SFX within 1 frame",
+  "ok": true,
+  "detail": "27 cues, off: []"
+ },
+ {
+  "check": "final mix transcript == script",
+  "ok": true,
+  "detail": "heard: \"The deadliest animal on Earth isn't a shark. It's this. So what if every mosquito vanished tomorrow? First, the good news. Malaria alone kills about 600,000 people a year. Most are children. Overnight, that could stop. No more bites, no buzzing in your ear at 3 a.m. But wait, that's not the whole story. Baby mosquitoes live in water, and fish eat them by the millions. Adults feed birds, bats, and frogs. In the Arctic, mosquito clouds are so huge, they change where caribou herds walk. Without them, birds that fly there to feed their chicks could go hungry. Here's the twist. There are over 3,000 kinds of mosquito, and only a few hundred bite humans. Scientists are already testing ways to remove just the dangerous ones. So maybe we don't need a world without mosquitoes. Just a world without the killers. Learn something new? Like and subscribe.\""
+ }
+]

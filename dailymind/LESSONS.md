@@ -510,3 +510,17 @@
   silhouette line shows; per-circle outline+fill leaves messy inner lines.
 - Lessons applied from the start (no re-render needed): stamps 0.3-0.5 s after their word, tonal taps (not noise)
   for impacts near key words, fronts drawn after toons, stamps placed away from faces and the frame edge.
+
+## What If All Mosquitoes Disappeared? (what-if #4) - RETENTION PLAYBOOK (owner: "people don't stay on the video")
+Owner approved these 7 upgrades (2026-12-01); use them on EVERY new video (template: `ultimate/make_mosq.py`):
+1. A new shot every <= 2-4 s: `shotcam()` hard-cuts to a new framing / mini-set on a spoken word inside each scene,
+   then drifts slowly. QC asserts the longest shot <= 4.5 s (`shot_starts_all()`).
+2. Shock fact on frame 0, not a "what if" setup ("The deadliest animal on Earth isn't a shark").
+3. Open loops every 10-15 s in the script ("But wait. That's not the whole story." / "Here's the twist.").
+4. Word-by-word captions, NO boxes: `caption_layer()` (outlined white text, current word gold, 1-3 words per chunk,
+   y=1480, small pop-in). Needs `vo_final.wav.wordlist.json` (chris_timing.py now writes it). QC checks every word.
+5. Quiet tense music bed (`music_bed()` in make_mosq_audio.py, ~-29 dB, side-chained under the voice).
+6. Short punchy sentences (3-8 words). 7. Last line echoes the hook so the loop/replay feels natural.
+- chris_timing.py line starts drift when the script and whisper tokenise differently ("3 a.m." vs "3am"): check the
+  line times against the word list and correct them by hand (they drive the scene cuts).
+- Chris read 874 chars in 56.6 s here (faster, punchier lines): the 61.5 s floor then holds the end card ~5 s.
